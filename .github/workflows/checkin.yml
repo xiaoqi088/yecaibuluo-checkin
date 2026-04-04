@@ -1,4 +1,4 @@
-name: Checkin
+name: 野菜部落自动签到
 
 on:
   schedule:
