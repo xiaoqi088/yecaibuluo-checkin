@@ -17,7 +17,7 @@ def checkin():
 
     payload = json.dumps({"email": EMAIL, "code": ""})
 
-    conn = http.client.HTTPConnection(HOST, timeout=15)
+    conn = http.client.HTTPSConnection(HOST, timeout=15)
     conn.request(
         "POST",
         API_PATH,
@@ -25,8 +25,8 @@ def checkin():
         headers={
             "Content-Type": "application/json",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Origin": "http://www.yecaibuluo.com",
-            "Referer": "http://www.yecaibuluo.com/checkin/",
+            "Origin": "https://www.yecaibuluo.com",
+            "Referer": "https://www.yecaibuluo.com/checkin/",
         },
     )
     resp = conn.getresponse()
